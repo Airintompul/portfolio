@@ -31,3 +31,24 @@
 .certificate-info p{font-size:11px;line-height:1.6;color:var(--muted);min-height:35px}
 @media(max-width:900px){.certificate-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.certificate-grid{grid-template-columns:1fr}.certificate-preview,.appreciation-preview{height:175px}}
+
+/* Contact details */
+.contact-details {
+  display: grid;
+  gap: 10px;
+  margin: 26px 0 22px;
+  max-width: 560px;
+  position: relative;
+  z-index: 1;
+}
+.contact-details p {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin: 0;
+  font-size: 0.95rem;
+}
+.contact-details p > span:first-child {
+  min-width: 76px;
+  opacity: 0.72;
+}
